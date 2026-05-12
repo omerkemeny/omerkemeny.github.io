@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Omer Kemeny — Software & Data Engineer. ETL pipelines, backend services, APIs, and data platforms.">
+    <title>Omer Kemeny — Software &amp; Data Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav" id="nav">
+    <div class="nav__inner container">
+        <a href="#hero" class="nav__brand">Omer Kemeny</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="nav__toggle-bar"></span>
+            <span class="nav__toggle-bar"></span>
+            <span class="nav__toggle-bar"></span>
+        </button>
+        <ul class="nav__links" id="navLinks">
+            <li><a href="#about"    class="nav__link">About</a></li>
+            <li><a href="#skills"   class="nav__link">Skills</a></li>
+            <li><a href="#projects" class="nav__link">Projects</a></li>
+            <li><a href="#contact"  class="nav__link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero" class="hero">
+    <div class="container">
+        <h1 class="hero__name">Omer Kemeny</h1>
+        <p class="hero__subtitle">Software &amp; Data Engineer</p>
+        <p class="hero__intro">
+            Python-focused software and data engineer with experience building ETL pipelines,
+            backend services, APIs, and data platforms. Interested in reliable data systems,
+            automation, and practical engineering projects.
+        </p>
+        <div class="hero__actions">
+            <!-- Update these links as needed -->
+            <a href="https://github.com/omerkemeny?tab=repositories"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn--primary">GitHub</a>
+            <a href="https://linkedin.com/in/omer-kemeny-759233259"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn--outline">LinkedIn</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section__title">About</h2>
+        <div class="about__body">
+            <p>
+                I'm a software and data engineer with hands-on experience designing and building
+                ETL/ELT pipelines, REST APIs, and backend services in Python. My work spans
+                relational and NoSQL databases (PostgreSQL, MongoDB, Redis), cloud data warehouses
+                (BigQuery), and containerized deployments on Docker, OpenShift, and Kubernetes.
+                I focus on building reliable systems with clean architecture, thorough data
+                validation, structured logging, and clear documentation — the kind of engineering
+                that holds up in production.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section section--alt">
+    <div class="container">
+        <h2 class="section__title">Skills</h2>
+        <div class="skills__grid">
+
+            <div class="skill-card">
+                <h3 class="skill-card__title">Languages</h3>
+                <ul class="tag-list">
+                    <li class="tag">Python</li>
+                    <li class="tag">SQL</li>
+                    <li class="tag">JavaScript</li>
+                    <li class="tag">Assembly</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3 class="skill-card__title">Backend &amp; APIs</h3>
+                <ul class="tag-list">
+                    <li class="tag">FastAPI</li>
+                    <li class="tag">REST APIs</li>
+                    <li class="tag">Microservices</li>
+                    <li class="tag">Cron Jobs</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3 class="skill-card__title">Data Engineering</h3>
+                <ul class="tag-list">
+                    <li class="tag">ETL / ELT</li>
+                    <li class="tag">PostgreSQL</li>
+                    <li class="tag">MongoDB</li>
+                    <li class="tag">BigQuery</li>
+                    <li class="tag">Data Modeling</li>
+                    <li class="tag">Data Validation</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3 class="skill-card__title">Cloud &amp; DevOps</h3>
+                <ul class="tag-list">
+                    <li class="tag">Docker</li>
+                    <li class="tag">OpenShift / Kubernetes</li>
+                    <li class="tag">Cloud Run</li>
+                    <li class="tag">Git</li>
+                    <li class="tag">CI/CD</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <h3 class="skill-card__title">Analytics &amp; Visualization</h3>
+                <ul class="tag-list">
+                    <li class="tag">Tableau</li>
+                    <li class="tag">Power BI</li>
+                    <li class="tag">Looker Studio</li>
+                    <li class="tag">Kibana</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section">
+    <div class="container">
+        <h2 class="section__title">Projects</h2>
+
+        <!-- DATA ENGINEERING -->
+        <div class="project-group">
+            <h3 class="project-group__label">Data Engineering</h3>
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">Sports ETL</h4>
+                        <p class="project-card__desc">
+                            A data engineering project that extracts football data from external APIs,
+                            transforms it into a standard schema, and loads it into BigQuery. Includes
+                            logging, metrics, dashboard monitoring, and cloud deployment.
+                        </p>
+                        <ul class="tag-list tag-list--sm">
+                            <li class="tag">Python</li>
+                            <li class="tag">BigQuery</li>
+                            <li class="tag">Cloud Run</li>
+                            <li class="tag">Docker</li>
+                            <li class="tag">Looker Studio</li>
+                        </ul>
+                    </div>
+                    <div class="project-card__footer">
+                        <a href="https://github.com/omerkemeny/sports_etl"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn btn--sm btn--outline">GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">COVID Administrative Region ETL</h4>
+                        <p class="project-card__desc">
+                            An ETL pipeline that transforms country-level COVID-19 data into
+                            administrative-region-level records, enriches selected regions, validates
+                            data, and loads it into PostgreSQL with transactional safety and constraints.
+                        </p>
+                        <ul class="tag-list tag-list--sm">
+                            <li class="tag">Python</li>
+                            <li class="tag">SQL</li>
+                            <li class="tag">PostgreSQL</li>
+                            <li class="tag">BigQuery</li>
+                            <li class="tag">ETL</li>
+                        </ul>
+                    </div>
+                    <div class="project-card__footer">
+                        <!-- Replace <span> with <a href="..."> when the repo is published -->
+                        <span class="btn btn--sm btn--outline btn--disabled" title="Repository not yet published">GitHub (coming soon)</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+        <!-- BACKEND / FULL STACK -->
+        <div class="project-group">
+            <h3 class="project-group__label">Backend &amp; Full Stack</h3>
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">Checkers AI Game</h4>
+                        <p class="project-card__desc">
+                            A playable checkers game built in Python with Pygame, including legal move
+                            generation, captures, queen promotion, local multiplayer, and an AI opponent
+                            implemented with the Minimax algorithm.
+                        </p>
+                        <ul class="tag-list tag-list--sm">
+                            <li class="tag">Python</li>
+                            <li class="tag">Pygame</li>
+                            <li class="tag">OOP</li>
+                            <li class="tag">Minimax</li>
+                        </ul>
+                    </div>
+                    <div class="project-card__footer">
+                        <!-- Replace <span> with <a href="..."> when the repo is published -->
+                        <span class="btn btn--sm btn--outline btn--disabled" title="Repository not yet published">GitHub (coming soon)</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+        <!-- EARLIER / SMALLER PROJECTS -->
+        <div class="project-group">
+            <h3 class="project-group__label">Earlier Work</h3>
+            <div class="project-grid">
+
+                <article class="project-card project-card--secondary">
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">Stock Dashboard</h4>
+                        <p class="project-card__desc">
+                            A dashboard for tracking and visualizing stock market data, with
+                            frontend and backend components and financial data presentation.
+                        </p>
+                        <ul class="tag-list tag-list--sm">
+                            <li class="tag">JavaScript</li>
+                            <li class="tag">Python</li>
+                            <li class="tag">APIs</li>
+                            <li class="tag">Dashboard</li>
+                        </ul>
+                    </div>
+                    <div class="project-card__footer">
+                        <!-- Replace <span> with <a href="..."> when the repo is published -->
+                        <span class="btn btn--sm btn--outline btn--disabled" title="Repository not yet published">GitHub (coming soon)</span>
+                    </div>
+                </article>
+
+                <article class="project-card project-card--secondary">
+                    <div class="project-card__body">
+                        <h4 class="project-card__title">Assembly Game Project</h4>
+                        <p class="project-card__desc">
+                            A small graphical game built in Assembly using MASM, demonstrating
+                            low-level control flow, game-loop logic, and memory/register-level
+                            programming concepts.
+                        </p>
+                        <ul class="tag-list tag-list--sm">
+                            <li class="tag">Assembly</li>
+                            <li class="tag">MASM</li>
+                            <li class="tag">Visual Studio</li>
+                        </ul>
+                    </div>
+                    <div class="project-card__footer">
+                        <!-- Replace <span> with <a href="..."> when the repo is published -->
+                        <span class="btn btn--sm btn--outline btn--disabled" title="Repository not yet published">GitHub (coming soon)</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section section--alt">
+    <div class="container contact">
+        <h2 class="section__title">Contact</h2>
+        <p class="contact__text">
+            Open to data engineering, backend, and software engineering roles.
+        </p>
+        <div class="contact__actions">
+            <!-- Update email address as needed -->
+            <a href="mailto:omerkemeny@gmail.com" class="btn btn--primary">Email</a>
+            <a href="https://github.com/omerkemeny?tab=repositories"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn--outline">GitHub</a>
+            <a href="https://linkedin.com/in/omer-kemeny-759233259"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn--outline">LinkedIn</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2026 Omer Kemeny</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
